@@ -1,3 +1,24 @@
+<div align="center">
+
+# `>_ ALAMEEN NAJEEB`
+
+### `CYBERSECURITY ENTHUSIAST • ETHICAL HACKER • SECURITY RESEARCHER`
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Initializing+Cybersecurity+Profile...;Ethical+Hacking+%7C+Network+Security;Penetration+Testing+%7C+Security+Research;AI%2FML+for+Cybersecurity;Think+Like+an+Attacker.+Build+Like+a+Defender." alt="Typing SVG" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=appu404&label=PROFILE+ACCESS&color=00ff41&style=for-the-badge" alt="Profile Views"/>
+
+</div>
+
+---
+
+## `root@allu:~$ whoami`
+
+
+
+
 <!-- <a href="https://github.com/Allu555/Allu555">
   
   <p align="center">
