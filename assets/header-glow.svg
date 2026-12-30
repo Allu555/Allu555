@@ -1,28 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="ALAMEEN NAJEEB — Cybersecurity Enthusiast, Ethical Hacker, Security Researcher">
   <defs>
-    <filter id="whiteglow" x="-30%" y="-80%" width="160%" height="260%">
-      <feGaussianBlur stdDeviation="4" result="b1"/>
-      <feGaussianBlur stdDeviation="10" result="b2"/>
-      <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="greenglow" x="-20%" y="-60%" width="140%" height="220%">
-      <feGaussianBlur stdDeviation="6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="softglow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#00ff41" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#00ff41" stop-opacity="0.7"/>
       <stop offset="1" stop-color="#00ff41" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="56" y="4" width="788" height="142" rx="16" fill="none" stroke="#ffffff" stroke-width="1.5" filter="url(#whiteglow)">
-    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.6s" repeatCount="indefinite"/>
-  </rect>
   <rect x="60" y="8" width="780" height="134" rx="14" fill="#0d1117"/>
-  <rect x="60" y="8" width="780" height="134" rx="14" fill="none" stroke="#00ff41" stroke-width="2" filter="url(#greenglow)">
-    <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
-  </rect>
-  <text x="450" y="72" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="44" font-weight="700" letter-spacing="3" fill="#ffffff" filter="url(#whiteglow)">&gt;_ ALAMEEN NAJEEB</text>
-  <text x="450" y="112" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="2" fill="#ffffff" filter="url(#whiteglow)">CYBERSECURITY ENTHUSIAST • ETHICAL HACKER • SECURITY RESEARCHER</text>
-  <rect x="150" y="126" width="600" height="2" fill="url(#g)" filter="url(#whiteglow)"/>
+  <rect x="60" y="8" width="780" height="134" rx="14" fill="none" stroke="#00ff41" stroke-opacity="0.55" stroke-width="1.5" filter="url(#softglow)"/>
+  <text x="450" y="72" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="44" font-weight="700" letter-spacing="3" fill="#f2f2f2">&gt;_ ALAMEEN NAJEEB</text>
+  <text x="450" y="112" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="2" fill="#9fe8bb">CYBERSECURITY ENTHUSIAST • ETHICAL HACKER • SECURITY RESEARCHER</text>
+  <rect x="150" y="126" width="600" height="2" fill="url(#g)"/>
 </svg>
