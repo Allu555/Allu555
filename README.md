@@ -10,6 +10,12 @@
 
 <img src="https://komarev.com/ghpvc/?username=Allu555&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge" alt="Profile Views" />
 
+<br><br>
+
+<img src="https://img.shields.io/github/followers/Allu555?style=for-the-badge&logo=github&label=Followers&color=00FF41&labelColor=111" alt="GitHub followers" />
+<img src="https://img.shields.io/badge/Open_to-Security_Roles-111?style=for-the-badge&logo=target&logoColor=00FF41" alt="Open to security roles" />
+<img src="https://img.shields.io/badge/Focus-AI%2FLLM_Security-111?style=for-the-badge&logo=openai&logoColor=00FF41" alt="Focus: AI/LLM security" />
+
 </div>
 
 ---
@@ -37,6 +43,19 @@
 - 🌱 Interests: **Cybersecurity, AI/ML, web performance**
 - 📬 Reach me: **[cyberallu8@gmail.com](mailto:cyberallu8@gmail.com)**
 - 🌐 Portfolio: **[allu.dev](https://allu.dev)**
+
+---
+
+## 🔬 Research Focus
+
+| Area | What I explore |
+|---|---|
+| **Prompt Injection** | How attackers hide instructions in data an LLM reads |
+| **Jailbreaks** | How guardrails fail — and how to make them stronger |
+| **AI Agents** | Tool-use attacks, approval steps, and safe agent design |
+| **Offensive Security** | Recon, scanning, and web-based security testing |
+
+> *Think like an attacker. Build like a defender.*
 
 ---
 
@@ -74,6 +93,9 @@
   <a href="https://github.com/Allu555/enterprise-security-scanner">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=enterprise-security-scanner&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" alt="Enterprise Security Scanner" />
   </a>
+  <a href="https://github.com/Allu555/medical-chatbot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=medical-chatbot&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" alt="Medical Chatbot" />
+  </a>
 </p>
 
 ---
@@ -89,9 +111,20 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allu555&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Allu555&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Allu555/Allu555/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+</p>
+
 ---
 
 ## 💻 Hacker Terminal
+
+<details>
+<summary><b>Click to open the terminal</b></summary>
 
 ```bash
 $ whoami
@@ -105,6 +138,8 @@ $ nmap -sC -sV target.local | grep "open"
 $ python3 exploit.py --target target.local
 [+] Exploit successful. Access granted.
 ```
+
+</details>
 
 <div align="center">
 
