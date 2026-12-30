@@ -149,6 +149,15 @@
 
 <p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
+## 🌍 Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Allu555&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Allu555.Allu555&left_color=%23111&right_color=%2300ff41" alt="Visitors" />
+</p>
+
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
+
 ## 💻 Hacker Terminal
 
 <details>
