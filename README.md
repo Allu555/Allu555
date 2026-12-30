@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-glow.svg" alt="ALAMEEN NAJEEB — Cybersecurity Enthusiast, Ethical Hacker, Security Researcher" width="900" />
+<img src="./assets/header-plain.svg" alt="ALAMEEN NAJEEB — Cybersecurity Enthusiast, Ethical Hacker, Security Researcher" width="900" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Ethical+Hacking+%7C+Network+Security;Penetration+Testing+%7C+Security+Research;AI+Security+%7C+Prompt+Injection+Research;Think+Like+an+Attacker.+Build+Like+a+Defender." alt="Typing SVG" />
 
