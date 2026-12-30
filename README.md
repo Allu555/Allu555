@@ -119,6 +119,23 @@
 
 <p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
+## 🏆 Achievements
+
+<p align="center"><img src="./assets/trophies.svg" width="900" alt="Achievements" /></p>
+
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
+
+## 🎓 Certifications & Currently Learning
+
+- ☁️ **Google Cloud Digital Leader** — in progress (Google Skills)
+- 🤖 **AI / LLM Security** — prompt injection & jailbreak research
+- 🐳 **DevOps** — Docker, CI/CD, GitHub Actions
+- 🔐 **Offensive Security** — penetration testing & bug bounty
+
+> *"Think like an attacker. Build like a defender."*
+
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
+
 ## 💻 Hacker Terminal
 
 <details>
