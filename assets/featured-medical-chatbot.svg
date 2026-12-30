@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="Medical Chatbot">
+  <defs><filter id="cardglow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
   <rect width="400" height="150" rx="10" fill="#0d1117"/>
-  <rect x="0.5" y="0.5" width="399" height="149" rx="10" fill="none" stroke="#1f6f43" stroke-opacity="0.55"/>
+  <rect x="0.5" y="0.5" width="399" height="149" rx="10" fill="none" stroke="#00ff41" stroke-width="1.6" filter="url(#cardglow)"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/></rect>
   <text x="24" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" fill="#00ff9c">Medical Chatbot</text>
   <text x="24" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#c9d1d9">AI medical chatbot with MedGemma,</text><text x="24" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#c9d1d9">QLoRA fine-tuning, RAG retrieval and</text><text x="24" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#c9d1d9">safety guardrails.</text>
   <circle cx="30" cy="126" r="6" fill="#3572A5"/>

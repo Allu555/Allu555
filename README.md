@@ -1,8 +1,6 @@
 <div align="center">
 
-# `>_ ALAMEEN NAJEEB`
-
-### `CYBERSECURITY ENTHUSIAST • ETHICAL HACKER • SECURITY RESEARCHER`
+<img src="./assets/header-glow.svg" alt="ALAMEEN NAJEEB — Cybersecurity Enthusiast, Ethical Hacker, Security Researcher" width="900" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Ethical+Hacking+%7C+Network+Security;Penetration+Testing+%7C+Security+Research;AI+Security+%7C+Prompt+Injection+Research;Think+Like+an+Attacker.+Build+Like+a+Defender." alt="Typing SVG" />
 
@@ -18,7 +16,7 @@
 
 </div>
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## 🎬 Cyber Hacker Anime
 
@@ -28,7 +26,7 @@
 
 *30-second draft — autoplay preview.*
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## `root@allu:~$ whoami`
 
@@ -44,7 +42,7 @@
 - 📬 Reach me: **[cyberallu8@gmail.com](mailto:cyberallu8@gmail.com)**
 - 🌐 Portfolio: **[allu.dev](https://allu.dev)**
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## 🔬 Research Focus
 
@@ -57,7 +55,7 @@
 
 > *Think like an attacker. Build like a defender.*
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## 🌐 Connect
 
@@ -68,7 +66,7 @@
   <a href="mailto:cyberallu8@gmail.com"><img src="https://img.shields.io/badge/Email-111?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## 🛠️ Stack & Tools
 
@@ -82,7 +80,7 @@
   <img src="https://img.shields.io/badge/OWASP-Secure_Coding-111?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
 </p>
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## 🚀 Featured Builds
 
@@ -98,7 +96,7 @@
   </a>
 </p>
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## 📊 GitHub Stats
 
@@ -119,7 +117,7 @@
   <img src="https://raw.githubusercontent.com/Allu555/Allu555/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 </p>
 
----
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
 ## 💻 Hacker Terminal
 
