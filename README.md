@@ -4,163 +4,97 @@
 
 ### `CYBERSECURITY ENTHUSIAST • ETHICAL HACKER • SECURITY RESEARCHER`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Initializing+Cybersecurity+Profile...;Ethical+Hacking+%7C+Network+Security;Penetration+Testing+%7C+Security+Research;AI%2FML+for+Cybersecurity;Think+Like+an+Attacker.+Build+Like+a+Defender." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Ethical+Hacking+%7C+Network+Security;Penetration+Testing+%7C+Security+Research;AI+Security+%7C+Prompt+Injection+Research;Think+Like+an+Attacker.+Build+Like+a+Defender." alt="Typing SVG" />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=appu404&label=PROFILE+ACCESS&color=00ff41&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Allu555&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
 ---
 
-## `root@allu:~$ whoami`
-
-
-
-
-<!-- <a href="https://github.com/Allu555/Allu555">
-  
-  <p align="center">
-  <img src="./assets/header_.png" alt="Tech Banner" width="100%" />
-</p> -->
+## 🎬 Cyber Hacker Anime
 
 <p align="center">
-  <img src="./assets/make_this_animation_gif_202607141941.gif"
-       alt="Animated Banner"
-       width="80%">
+  <img src="https://github.com/user-attachments/assets/0473610b-5b1e-4ce6-a55d-62c6ccbfa49e" alt="Cyber Hacker Anime — autoplay preview" width="800">
 </p>
 
-<!-- Cyberpunk / Hacking themed GitHub Profile README for Allu -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Allu555/assets/main/neon-grid-bg.gif" width="100%" alt="Neon Grid Background"/>
-</p>
+https://github.com/user-attachments/assets/e6844adf-4542-40a6-9f99-f9a7188b8a2e
 
-<p align="center" style="margin-top:-160px;">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=36&pause=900&color=00FF9C&center=true&vCenter=true&width=900&lines=Hey%2C+I'm+Alameen;Cybersecurity+%7C+AI+%7C+Web+Dev;Stay+Anonymous+%E2%9A%A1+Stay+Secure" alt="Typing SVG" />
-  </a>
-</p>
-
-
-
-<p align="center">
-  <img src="https://media2.giphy.com/media/l0IyeheChYxx2byDu/giphy.gif" alt="Rotating Turbo Fan" width="300" />
-</p>
-
-
-
-
-<!-- Neon Typing Header -->
-
-<p align="center">
-  <img src="https://i.ibb.co/BgRmC84/hacker-terminal.gif" width="100%" alt="Hacker Terminal Background"/>
-</p>
-
-<p align="center" style="margin-top:-150px;">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=500&color=00FF9C&center=true&vCenter=true&width=850&lines=Initializing+Exploit+...;Loading+Payload+...;Exfiltrating+Data+..." alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/HZeTeECx5RtAhQ8Dz2/giphy.gif" alt="Cyber Data Stream Animation" width="600" />
-</p>
-
-<!-- Matrix Banner -->
-<p align="center">
-  <img src="https://i.ibb.co/f8n4fT8/matrix-banner.gif" width="100%" alt="Matrix Rain Animation"/>
-</p>
+*Autoplay preview above — press play on the video and unmute for sound. 30-second draft.*
 
 ---
 
+## `root@allu:~$ whoami`
+
+<p align="center">
+  <img src="./assets/make_this_animation_gif_202607141941.gif" alt="Animated Banner" width="80%">
+</p>
+
 ## 👨‍💻 About Me
-- 🔭 Currently working on: **Web-based Testing **  
-- 🌱 Interests: **Cybersecurity, AI/ML, Web Performance Optimization**  
-- 📬 Reach me: **[cyberallu8@gmai.com](mailto:cyberallu8@gmail.com)**  
-- 🧪 Portfolio: **[https://allu.dev](https://allu.dev)**  
+
+- 🔭 Currently working on: **Web-based security testing**
+- 🧪 Researching: **AI/LLM security — prompt injection, jailbreaks and defences**
+- 🌱 Interests: **Cybersecurity, AI/ML, web performance**
+- 📬 Reach me: **[cyberallu8@gmail.com](mailto:cyberallu8@gmail.com)**
+- 🌐 Portfolio: **[allu.dev](https://allu.dev)**
 
 ---
 
 ## 🌐 Connect
+
 <p align="center">
-  <a href="https://twitter.com/allu_codes"><img src="https://img.shields.io/badge/Twitter-111?style=for-the-badge&logo=twitter&logoColor=00acee" /></a>
-  <a href="https://www.linkedin.com/in/alameen-najeeb-4145022b2/"><img src="https://img.shields.io/badge/LinkedIn-111?style=for-the-badge&logo=linkedin&logoColor=0e76a8" /></a>
-  <a href="https://instagram.com/allu_4_4_4"><img src="https://img.shields.io/badge/Instagram-111?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
-  <a href="mailto:cyberallu8@gmail.com"><img src="https://img.shields.io/badge/Email-111?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+  <a href="https://twitter.com/allu_codes"><img src="https://img.shields.io/badge/Twitter-111?style=for-the-badge&logo=twitter&logoColor=00acee" alt="Twitter" /></a>
+  <a href="https://www.linkedin.com/in/alameen-najeeb-4145022b2/"><img src="https://img.shields.io/badge/LinkedIn-111?style=for-the-badge&logo=linkedin&logoColor=0e76a8" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/allu_4_4_4"><img src="https://img.shields.io/badge/Instagram-111?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="mailto:cyberallu8@gmail.com"><img src="https://img.shields.io/badge/Email-111?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 ---
 
 ## 🛠️ Stack & Tools
-<p align="center">
-  <!-- Standard Dev & OS Tools -->
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,bash,github,linux,kali,ubuntu,docker,mysql,vscode" />
 
-  <!-- Pentesting Tools -->
-  <img src="https://nmap.org/images/nmap-logo-256x256.png" width="48" height="48" alt="Nmap" />
-  <img src="https://www.kali.org/tools/hydra/images/hydra-logo.svg" width="48" height="48" alt="Hydra" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,bash,github,linux,kali,ubuntu,docker,mysql,vscode" alt="Tech stack" />
 </p>
 
-<!-- 🐍 GitHub Contribution Snake -->
-![GitHub Contribution Snake](https://raw.githubusercontent.com/BEPb/BEPb/output/github-contribution-grid-snake.svg)
-
-<!-- 🐍 Dark Mode Snake -->
-![GitHub Contribution Snake Dark](https://raw.githubusercontent.com/BEPb/BEPb/output/github-contribution-grid-snake-dark.svg)
-
-
----
-
-## 📊 GitHub StaTS
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Allu555&theme=react-dark&hide_border=true&area=true" width="100%"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=Allu555&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Allu555&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allu555&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Cybersecurity-111?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe" />
+  <img src="https://img.shields.io/badge/HackTheBox-Penetration_Testing-111?style=for-the-badge&logo=hackthebox&logoColor=9fef00" alt="HackTheBox" />
+  <img src="https://img.shields.io/badge/OWASP-Secure_Coding-111?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
 </p>
 
 ---
 
 ## 🚀 Featured Builds
+
 <p align="center">
-
-  <!-- Threat Intel Dashboard -->
   <a href="https://github.com/Allu555/DragonHunter">
-    <img src="https://img.shields.io/badge/DragonHunter-%23000?style=for-the-badge&logo=github&logoColor=00FF9C&labelColor=111&color=111" />
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=DragonHunter&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" />
-</a>
-
-
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=DragonHunter&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" alt="DragonHunter" />
+  </a>
+  <a href="https://github.com/Allu555/enterprise-security-scanner">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=enterprise-security-scanner&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" alt="Enterprise Security Scanner" />
+  </a>
 </p>
-
-
-
-🧠 Certifications / Badges
-<p align="center"> <img src="https://img.shields.io/badge/TryHackMe%20-%20Cybersecurity-111?style=for-the-badge&logo=tryhackme&logoColor=red"/> <img src="https://img.shields.io/badge/HackTheBox%20-%20Penetration%20Testing-111?style=for-the-badge&logo=hackthebox&logoColor=9fef00"/> <img src="https://img.shields.io/badge/OWASP%20-%20Secure%20Coding-111?style=for-the-badge&logo=owasp&logoColor=white"/> <img src="https://img.shields.io/badge/Coursera%20-%20AI%20%26%20ML-111?style=for-the-badge&logo=coursera&logoColor=2A73CC"/> </p>
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:434343&height=120&section=footer"/>
-</p>
-
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Connection+terminated.;Session+closed.;Stay+anonymous.+Stay+secure." alt="Footer Typing Animation" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Allu555&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Allu555&theme=tokyonight&hide_border=true" height="160" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Allu555&color=00FF9C&style=flat-square" alt="Profile Views"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allu555&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages" />
 </p>
 
-
- 
-
-
-
-
+---
 
 ## 💻 Hacker Terminal
+
 ```bash
 $ whoami
 allu@cyberdeck
@@ -172,6 +106,10 @@ $ nmap -sC -sV target.local | grep "open"
 
 $ python3 exploit.py --target target.local
 [+] Exploit successful. Access granted.
+```
 
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Connection+terminated.;Session+closed.;Stay+anonymous.+Stay+secure." alt="Footer Typing Animation" />
 
+</div>
