@@ -136,6 +136,19 @@
 
 <p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
+## 🕒 Recent Activity
+
+- 📓 [prompt-phase1](https://github.com/Allu555/prompt-phase1) — Jupyter Notebook · updated Dec 2026
+- 🐍 [glider-python](https://github.com/Allu555/glider-python) — Python · updated Dec 2026
+- 🎬 [Netflix-Clone-with-Django](https://github.com/Allu555/Netflix-Clone-with-Django) — JavaScript · updated Dec 2026
+- 🦀 [spoti-rust](https://github.com/Allu555/spoti-rust) — Rust · updated Dec 2026
+
+## ✍️ Latest Writing
+
+- 📝 First story published on **Medium** — Dec 2026
+
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
+
 ## 💻 Hacker Terminal
 
 <details>
