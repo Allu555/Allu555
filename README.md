@@ -88,13 +88,13 @@
 
 <p align="center">
   <a href="https://github.com/Allu555/DragonHunter">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=DragonHunter&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" alt="DragonHunter" />
+    <img src="./assets/featured-dragonhunter.svg" alt="DragonHunter" />
   </a>
   <a href="https://github.com/Allu555/enterprise-security-scanner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=enterprise-security-scanner&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" alt="Enterprise Security Scanner" />
+    <img src="./assets/featured-enterprise-security-scanner.svg" alt="Enterprise Security Scanner" />
   </a>
   <a href="https://github.com/Allu555/medical-chatbot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Allu555&repo=medical-chatbot&theme=react&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF&hide_border=true" alt="Medical Chatbot" />
+    <img src="./assets/featured-medical-chatbot.svg" alt="Medical Chatbot" />
   </a>
 </p>
 
@@ -103,12 +103,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Allu555&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats" />
+  <img src="./assets/github-stats.svg" height="170" alt="GitHub stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Allu555&theme=tokyonight&hide_border=true" height="160" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allu555&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages" />
+  <img src="./assets/top-languages.svg" height="170" alt="Top languages" />
 </p>
 
 <p align="center">
