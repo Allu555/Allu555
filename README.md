@@ -20,9 +20,7 @@
   <img src="https://github.com/user-attachments/assets/0473610b-5b1e-4ce6-a55d-62c6ccbfa49e" alt="Cyber Hacker Anime — autoplay preview" width="800">
 </p>
 
-https://github.com/user-attachments/assets/e6844adf-4542-40a6-9f99-f9a7188b8a2e
-
-*Autoplay preview above — press play on the video and unmute for sound. 30-second draft.*
+*30-second draft — autoplay preview.*
 
 ---
 
