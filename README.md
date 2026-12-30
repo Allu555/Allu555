@@ -149,6 +149,12 @@
 
 <p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
 
+## 🧊 3D Contribution Graph
+
+<p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution graph" /></p>
+
+<p align="center"><img src="./assets/glow-divider.svg" alt="" width="100%" /></p>
+
 ## 🌍 Visitors
 
 <p align="center">
